@@ -1,10 +1,5 @@
-"""
-╔══════════════════════════════════════════════════════════════════╗
-║              PROJECT AETHER — Kaoru Companion v2.1              ║
-║         Animated Anime AI Companion + Voice (Phase 2)           ║
-╚══════════════════════════════════════════════════════════════════╝
-"""
-
+"""PROJECT AETHER — Kaoru Companion
+Animated Anime AI Companion + Voice (Phase 2)"""    
 import os
 import gradio as gr
 import requests
